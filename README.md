@@ -12,4 +12,5 @@ Run node --test test.mjs from this directory to check syntax, storage, permissio
 
 ## GitHub Pages
 
-The browser edition runs from index.html. Select main and the root directory in Pages settings. Inventory stays in IndexedDB in the current browser. The Node server and SQLite database run separately on your computer.
+GitHub Pages publishes docs/index.html from main. Keep Pages pointed at /docs so only the dashboard is published. Copy any changes from index.html to docs/index.html before deploying. Inventory stays in IndexedDB in the current browser. The Node server and SQLite database run separately on your computer.
+
