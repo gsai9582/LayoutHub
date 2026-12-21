@@ -1,0 +1,6 @@
+*.sqlite*
+*.db*
+.env*
+LaptopReview.html
+node_modules/
+*.zip
